@@ -18,6 +18,7 @@ import type { Feature } from "geojson";
 
 import type { Loader } from "@loaders.gl/loader-utils";
 
+//import { PMTWorkerLoader, PMTLoader } from "../pmt-loader";
 import { PMTWorkerLoader } from "../pmt-loader";
 
 // from @deck.gl/geo-layers/src/mvt-layer/mvt-layer
@@ -207,6 +208,8 @@ export class PMTLayer<
     const raster = this.props.raster;
     // @ts-ignore
     const workerUrl = this.props.workerUrl;
+
+    //console.log("this.props", this.props);
 
     (this as any)._updateTileData = async (): Promise<void> => {
       const data = this.props.data;

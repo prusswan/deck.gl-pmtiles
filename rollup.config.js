@@ -42,6 +42,7 @@ export default [
     },
   },
   // iife bundle for use with pydeck, see https://github.com/visgl/deck.gl/issues/4506
+  /*
   {
     input: `src/index.ts`,
     //input: 'src/bundle.js',
@@ -79,4 +80,5 @@ export default [
       commonjs()
     ]
   }
+  */
 ]

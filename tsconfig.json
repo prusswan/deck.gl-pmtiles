@@ -7,7 +7,7 @@
     "module": "es2020",
     "moduleResolution": "node",
     "noImplicitAny": false,
-    "allowJs": false,
+    "allowJs": true,
     "outDir": "example/public/dist",
     "preserveConstEnums": true,
     "baseUrl": "./src/",
